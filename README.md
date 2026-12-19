@@ -76,3 +76,17 @@ See the repository for licensing information.
 ---
 
 **Developed with Python.**
+
+## Development Note
+
+AI-assisted development. The code was reviewed and tested by the author.
+
+---
+
+<p align="center">
+  <a href="https://github.com/arrianmunsod">
+    <strong>← BACK TO ARRIAN'S GITHUB PROFILE</strong>
+  </a>
+  <br>
+  <sub>Explore more projects, scripts, and technical documentation.</sub>
+</p>
