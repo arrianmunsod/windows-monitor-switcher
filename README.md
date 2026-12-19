@@ -1,6 +1,7 @@
-# Windows Monitor Switcher
+# Window Monitor Switcher
 
-A lightweight, simple, and free Windows utility that allows you to move the currently active application window between two monitors using a customizable keyboard shortcut. Created with Python to provide a practical solution for dual-monitor users without the unnecessary features and complexity of larger third-party applications.
+A FREE, lightweight, and simple Windows utility that allows you to move the currently active application window between two monitors using a customizable keyboard shortcut. Created with Python to provide a practical solution for dual-monitor users without the unnecessary features and complexity of larger third-party applications.
+<br>
 
 <p align="center">
   <img src="MonitorSwitcherScreenShotv3.png"
@@ -58,8 +59,7 @@ The original Python source code is also available in this repository for develop
 | Package | Description |
 |---|---|
 | Python Source ZIP | Contains the original Python application files. |
-| Executable ZIP - Part 1 | First part of the precompiled application archive. |
-| Executable ZIP - Part 2 | Second part of the precompiled application archive. |
+| Executable ZIP | Precompiled application archive. |
 
 ## Purpose
 
