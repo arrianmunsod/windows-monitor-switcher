@@ -69,13 +69,6 @@ This project was created to solve a simple productivity problem: quickly moving 
 
 The goal was to develop a straightforward utility that does exactly what it is supposed to do.
 
-## License
-
-See the repository for licensing information.
-
----
-
-**Developed with Python.**
 
 ## Development Note
 
