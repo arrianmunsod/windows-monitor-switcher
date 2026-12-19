@@ -5,7 +5,7 @@ A lightweight, simple, and free Windows utility that allows you to move the curr
 <p align="center">
   <img src="MonitorSwitcherScreenShot.png"
        alt="Windows Monitor Switcher Screenshot"
-       style="max-height: 200px; width: auto;">
+       style="height: 200px; width: auto;">
 </p>
 
 ## Download
