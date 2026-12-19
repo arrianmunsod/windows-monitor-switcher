@@ -1,6 +1,26 @@
 # Windows Monitor Switcher
 
-A lightweight, simple, free Windows utility that allows you to move the currently active application window between two monitors using a customizable keyboard shortcut. Created with Python to provide a simple, practical solution for dual-monitor users without the unnecessary features and complexity of larger third-party applications.
+A lightweight, simple, and free Windows utility that allows you to move the currently active application window between two monitors using a customizable keyboard shortcut. Created with Python to provide a practical solution for dual-monitor users without the unnecessary features and complexity of larger third-party applications.
+
+## Download
+
+**[Download Windows Monitor Switcher v1.0.0](https://github.com/arrianmunsod/windows-monitor-switcher/releases/tag/v1.0.0)**
+
+The precompiled Windows executable is available through GitHub Releases. No Python installation is required.
+
+### Precompiled Executable (Recommended)
+
+1. Visit the [Windows Monitor Switcher Releases page](https://github.com/arrianmunsod/windows-monitor-switcher/releases/tag/v1.0.0).
+2. Download both executable ZIP parts (Part 1 and Part 2).
+3. Place both files in the same folder.
+4. Extract the archive starting with Part 1 using 7-Zip or a compatible archive utility.
+5. Run the extracted executable.
+
+**Important:** Both ZIP parts are required to extract and use the application successfully.
+
+### Python Source Code
+
+The original Python source code is also available in this repository for developers and users who want to inspect, modify, or run the application using Python.
 
 ## Features
 
@@ -10,33 +30,6 @@ A lightweight, simple, free Windows utility that allows you to move the currentl
 - **Automatic Startup:** Optionally launch the application automatically when Windows starts.
 - **Persistent Settings:** Preserve your configured preferences after restarting Windows.
 - **Lightweight:** Designed to perform one specific task without unnecessary features.
-
-## Download
-
-There are two ways to download and use the application.
-
-### Option 1: Precompiled Executable (Recommended)
-
-**No Python installation required.**
-
-1. Download the ZIP file containing the compiled `.exe` application.
-2. Extract the ZIP file to your preferred folder.
-3. Run the executable.
-4. Configure your preferred keyboard shortcut.
-5. Enable automatic startup if desired.
-
-This is the easiest option for users who simply want to use the application without dealing with Python or source code.
-
-### Option 2: Python Source Code
-
-For developers or users who want to inspect, modify, or run the application using Python.
-
-1. Download the ZIP file containing the Python source code.
-2. Extract the contents.
-3. Install the required Python dependencies, if applicable.
-4. Run the application using Python.
-
-Refer to the source code and project files for implementation details.
 
 ## How to Use
 
@@ -56,18 +49,21 @@ Refer to the source code and project files for implementation details.
 
 ## Project Structure
 
-The repository includes the following downloadable packages:
-
 | Package | Description |
 |---|---|
 | Python Source ZIP | Contains the original Python application files. |
-| Executable ZIP | Contains the precompiled Windows executable for easy installation and use. |
+| Executable ZIP - Part 1 | First part of the precompiled application archive. |
+| Executable ZIP - Part 2 | Second part of the precompiled application archive. |
 
 ## Purpose
 
 This project was created to solve a simple productivity problem: quickly moving application windows between two monitors without navigating Windows display settings or relying on complicated third-party software.
 
 The goal was to develop a straightforward utility that does exactly what it is supposed to do.
+
+## License
+
+See the repository for licensing information.
 
 
 ## Development Note
